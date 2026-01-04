@@ -1,0 +1,203 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root
+{
+    --dark:black;
+    --button:navy;
+    --button-hover:blue;
+    --light:white;
+    --delete:red;
+    --delte-hover:rgb(139, 18, 18);
+    --update:crimson;
+    --update-hover:rgb(186, 18, 51);
+    --get:lime;
+    --get-hover:rgb(15, 199, 15);
+    --getall:rgb(39, 102, 39);
+    --geall-hover:rgb(0, 0, 0);
+}
+.frame
+{
+    height: 100vh;
+    width: 100vw;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.frame>.left
+{
+    height: 100vh;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--dark);
+background-color: var(--dark);
+}
+.frame>.right
+{
+    height: 100vh;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--dark);
+    background-color: var(--dark);
+}
+.right>form
+{
+    height: 620px;
+    width: 500px;
+    border: 3px solid var(--dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    background-color: var(--light);
+}
+form>#heading
+{
+    color: var(--dark);
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+form>#id,#name,#role,#salary,#email
+{
+    height: 40px;
+    width: 85%;
+    margin-bottom: 18px;
+   border: 2px solid var(--dark);
+}
+#id[placeholder],#name[placeholder],#role[placeholder],#salary[placeholder],#email[placeholder]
+{
+    text-indent: 30px;
+}
+form>#insert
+{
+    height: 40px;
+    width: 85%;
+    border: none;
+    border-radius: 5px;
+    margin-top: 5px;
+    background-color: var(--button);
+    color:var(--light);
+    cursor: pointer;
+    &:active
+    {
+        transition: all 1s ease-in-out;
+        background-color: var(--button-hover);
+    }
+}
+form>#deleted
+{
+     height: 40px;
+    width: 85%;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--delete);
+    color:var(--light);
+    margin-top: 10px;
+    cursor: pointer;
+    &:active
+    {
+        transition: all 1s ease-in-out;
+        background-color: var(--delte-hover);
+    }
+}
+form>#update
+{
+       height: 40px;
+    width: 85%;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--update);
+    color:var(--light);
+    margin-top: 10px;
+    cursor: pointer;
+    &:active
+    {
+        transition: all 1s ease-in-out;
+        background-color: var(--update-hover);
+    }
+}
+form>#get
+{
+         height: 40px;
+    width: 85%;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--get);
+    color:var(--light);
+    margin-top: 10px;
+    cursor: pointer;
+    &:active
+    {
+        transition: all 1s ease-in-out;
+        background-color: var(--get-hover);
+    }
+}
+form>#getall
+{
+    height: 40px;
+    width: 85%;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--getall);
+    color:var(--light);
+    margin-top: 10px;
+    cursor: pointer;
+    &:active
+    {
+        transition: all 1s ease-in-out;
+        background-color: var(--geall-hover);
+    }
+}
+
+table{
+    border-collapse: collapse;
+border: 2px solid var(--light);
+}
+th{
+    height: 35px;
+    width: 150px;
+    background-color: var(--dark);
+    color: var(--light);
+}
+td
+{
+    height: 30px;
+    width: 150px;
+    text-align: center;
+    color: var(--light);
+}
+th:nth-child(5)
+{
+    width: 250px;
+}
+td:nth-child(4)
+{
+    width: 250px;
+}
+th:nth-child(1),td:nth-child(1)
+{
+    width: 100px;
+}
+th:nth-child(3),td:nth-child(3)
+{
+    width: 180px;
+}
+th:nth-child(4),td:nth-child(4)
+{
+    width: 140px;
+}
+th:nth-child(1),td:nth-child(1)
+{
+    width: 120px;
+}
